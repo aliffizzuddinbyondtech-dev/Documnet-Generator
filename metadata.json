@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Word",
+  "description": "A world-class document editor with built-in Gemini AI assistance for writing, summarizing, and grammar fixing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
